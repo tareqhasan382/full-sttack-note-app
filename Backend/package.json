@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "src/server.ts",
   "scripts": {
-    "dev": "ts-node-dev --rs --poll src/server.ts ",
-    "build": "tsc",
-    "start": "node ./dist/server.js"
+    "dev": "node init && ts-node-dev --rs --poll src/server.ts ",
+    "build": "node init && tsc",
+    "start": "node init && node ./dist/server.js"
   },
   "license": "MIT",
   "dependencies": {

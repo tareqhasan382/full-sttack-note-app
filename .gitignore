@@ -3,3 +3,5 @@ Backend/.env
 NoteApp/node_modules
 NoteApp/.env
 NoteApp/Note.txt
+config.bat
+node_modules
